@@ -4,9 +4,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=800&height=70&duration=4000&lines=Software+Engineer;Full+Stack+Developer;AI+%2F+LLM+Application+Developer;Python+%26+FastAPI+Developer" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=phani41&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views"/>
-</p>
+
 
 </div>
 
