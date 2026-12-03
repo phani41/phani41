@@ -90,7 +90,7 @@
 
 ## 💼 Experience
 
-**Forward Deployed Engineer** · The Ksquare Group (Onsite) · *Sep 2026 – Nov 2026*
+**Forward Deployed Engineer Intern** · The Ksquare Group (Onsite) · *Sep 2026 – Nov 2026*
 * Contributed to an AI-powered healthcare application during a three-month full stack engagement
 * Worked across React.js, Node.js and FastAPI-based Python AI service integration
 * Implemented features, integrated REST APIs, and took part in end-to-end development and testing
