@@ -15,12 +15,11 @@
 ## 🌟 About Me
 
 * 💻 Early-career Software Engineer building web applications, REST APIs and AI-powered solutions with React.js, Next.js, Node.js and Python
-* 🏢 Former **Forward Deployed Engineer** at The Ksquare Group (Sep 2026 – Nov 2026): AI-powered healthcare application
+* 🏢 Former **Forward Deployed Engineer Intern** at The Ksquare Group (Sep 2026 – Nov 2026): AI-powered healthcare application
 * 💼 Former **Software Development Engineer Intern** at Yubhian Technologies LLP (Aug 2025 – Jan 2026)
 * 🤖 Hands-on with LangChain, LangGraph, RAG, MCP and LLM observability (LangSmith, Langfuse)
 * 🎓 B.Tech Information Technology, Vishnu Institute of Technology, Bhimavaram | CGPA **8.59/10** | Expected 2027
 * 🎓 Diploma in Computer Engineering, Smt B. Seetha Polytechnic | CGPA **8.7/10** | 2024
-* 🧠 Solved **200+ DSA problems** on LeetCode
 * 🏆 Participated in **Smart India Hackathon (SIH)**
 * 📍 Bhimavaram, Andhra Pradesh, India
 
@@ -116,7 +115,9 @@
 * REST APIs and document ingestion for claim submissions, medical file uploads and appeal records
 * Magic byte verification and medical-domain validation to keep unsupported files and irrelevant content out of the AI workflow
 
-🔗 GitHub: <!-- TODO: add repo link -->
+🔗 GitHub: https://github.com/phani41/Claim-Deny
+
+🌐 Live: Under Maintance
 
 ---
 
@@ -149,23 +150,23 @@
 
 ---
 
-### 📊 Customer Shopping Behavior Analytics
+### 🚀 DevBoard AI: AI-Powered Project Management Platform
 
-**Tech Stack:** Python, SQL, Power BI, Streamlit
+**Tech Stack:** Next.js 15, React 19, TypeScript, FastAPI, PostgreSQL, SQLAlchemy, OpenRouter, Resend
 
-* Analyzed 3,000+ retail customer transactions
-* SQL-driven customer behavior and loyalty analysis
-* Interactive dashboards and business insights
+* Full stack project management app with dashboard, projects, tasks, analytics and a drag-and-drop Kanban board
+* AI features via OpenRouter: task breakdown into subtasks, bug explainer (root cause + fixes) and documentation generator
+* JWT authentication (python-jose + bcrypt), rate-limited endpoints, and email-based password reset (Resend) with single-use, 30-minute tokens
+* TanStack Query, React Hook Form + Zod, Recharts analytics, Alembic migrations, dark/light theme
 
-🔗 GitHub: https://github.com/phani41/customer-shopping-behavior-analytics
+🔗 GitHub: https://github.com/phani41/DevBoard-AI
 
-🌐 Live: https://customer-shopping-behavior-analytics-849k7lvcks5ndl2osf5gsa.streamlit.app/
+🌐 Live: https://dev-board-ai.vercel.app/
 
 ---
 
 ## 🏆 Achievements & Certifications
 
-* 🧠 Solved 200+ Data Structures & Algorithms problems on LeetCode
 * 🏆 Participated in Smart India Hackathon (SIH)
 * 📜 Python Essentials 1 – Cisco Networking Academy
 * 📜 SQL – HackerRank
@@ -196,7 +197,6 @@
 * Full Stack Development Projects
 * AI-Powered / Agentic Applications
 * Open Source Projects
-* Data Analytics Projects
 * Hackathons and Startup Ideas
 
 ---
