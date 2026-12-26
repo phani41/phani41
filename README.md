@@ -13,7 +13,7 @@
 ## 🌟 About Me
 
 * 💻 Early-career Software Engineer building web applications, REST APIs and AI-powered solutions with React.js, Next.js, Node.js and Python
-* 🏢 Former **Forward Deployed Engineer Intern** at The Ksquare Group (Sep 2026 – Nov 2026): AI-powered healthcare application
+* 🏢 Former **Forward Deployed Engineer** at The Ksquare Group (Sep 2026 – Nov 2026): AI-powered healthcare application
 * 💼 Former **Software Development Engineer Intern** at Yubhian Technologies LLP (Aug 2025 – Jan 2026)
 * 🤖 Hands-on with LangChain, LangGraph, RAG, MCP and LLM observability (LangSmith, Langfuse)
 * 🎓 B.Tech Information Technology, Vishnu Institute of Technology, Bhimavaram | CGPA **8.59/10** | Expected 2027
